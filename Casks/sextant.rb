@@ -1,8 +1,8 @@
 # Homebrew cask of Sextant, rendered by scripts/packaging.mjs from a published release (ADR-0104).
 # Do not edit the copy in the tap by hand: the release workflow overwrites it.
 cask "sextant" do
-  version "0.30.10"
-  sha256 "1ca2abebe1368cc4c525cfcc6d203c03528c9971ae6be65f570527fb22af1958"
+  version "0.30.11"
+  sha256 "72781b08ab18316b4c29d5555422ab878894503d9a512149b0fae6946625ab16"
 
   url "https://github.com/FriendsOfKubernetes/sextant/releases/download/v#{version}/Sextant_#{version}_universal.dmg"
   name "Sextant"
